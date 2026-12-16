@@ -1,0 +1,11 @@
+.DS_Store
+.MATLABDriveTag
+*.asv
+*.log
+*.nirs
+*.jac
+*.mat
+homer2/
+iso2mesh-master/
+MNI152_headModel/
+output/
