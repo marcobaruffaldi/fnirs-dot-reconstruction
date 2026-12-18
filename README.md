@@ -29,7 +29,7 @@ The [coursework presentation](presentation/Hw2-Group2.pdf) reports a comparison 
 - The distance-restricted array produced more localized maps, interpreted in the slides as less affected by noise and extracerebral contributions.
 - The displayed response peaked at approximately **7 seconds**, with frontal and parietal patterns discussed in relation to the color-naming task and array coverage.
 
-These are the observations and conclusions documented in the supplied presentation. The original analysis code and earlier code variants are preserved in this repository.
+The presentation contains the corresponding sensitivity maps and HbO/HbR figures. Earlier MATLAB versions are in `archive/matlab/`.
 
 ## Contents
 
